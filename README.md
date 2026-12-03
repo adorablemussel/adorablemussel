@@ -21,3 +21,8 @@
 </div>
 
 ###
+
+<h3 align="center">Contact me:</h3>
+<div align="center" data-importer="techs" align="left">
+  <div>szymon.krzyszt@gmail.com</div>
+</div>
